@@ -1,0 +1,5 @@
+Welcome to the Canvas-Game wiki!
+
+For this game I would like to make an rpg type game that gives vibes from some birds eye perspective older games, but is two player and can be played with enjoyment by all.
+
+My plan was originally to make a quiz type game to decide life choices such as whether or not to go to uni. Each choice would then affect the speed at which you reach your end goal. However I changed this based on feedback from potential users to make it a game where you have a character that you can move with constant enemies pouring in that you have to shoot before they reach you. This game will be copied to the other side of the screen as well so that the person that wins is the person that dies last and has the highest score, there may also be a way to purchase upgrades, however that may be later in development because I have a time limit.
